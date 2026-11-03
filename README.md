@@ -1,6 +1,6 @@
 # ABU Robocon 2026 — Autonomous Robot
 
-ROS 2 workspace for the autonomous robot developed by the Robotics Club of Pulchowk Campus for **ABU Robocon 2026**.
+ROS 2 workspace for the autonomous robot developed for **ABU Robocon 2026**.
 
 The workspace consists of five interconnected packages, maintained as Git submodules.
 
